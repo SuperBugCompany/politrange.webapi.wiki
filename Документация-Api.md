@@ -1,0 +1,135 @@
+## Rest Api
+1. [Статистика](https://github.com/SuperBugCompany/politrange.webapi/wiki/_new#%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0)
+1. [Сайт](https://github.com/SuperBugCompany/politrange.webapi/wiki/_new#%D0%A1%D0%B0%D0%B9%D1%82)
+1. [Персонажи](https://github.com/SuperBugCompany/politrange.webapi/wiki/_new#%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8)
+
+### Статистика
+Адресс | Тип запроса | Описание | Сделано | Пример ответа JSON
+---------- | ---------------- | ------------- | ------------ | --------------------
+/api/stats/1 | get |Получить список имена с упоминанием указанного сайта | + | 1
+/api/stats/1?data1=...&data2=... | get | Получить список имена и упоминаний за период | - | 2
+
+1.
+```json
+[
+  {
+    "personName": "Медведев",
+    "rank": 25
+  },
+  {
+    "personName": "Навальный",
+    "rank": 25
+  }
+]
+```
+2.
+``` json
+```
+### Сайт
+
+Адресс | Тип запроса | Описание | Сделано | Пример ответа JSON
+---------- | ---------------- | ------------- | ------------ | --------------------
+/api/sites | get | Получить список сайтов | да | 1
+/api/sites/1 | get | Получить сайт | + | 2
+/api/sites | post | Добавить сайт | + | 3
+/api/sites | delete | Удалить сайт | + | 4
+/api/sites/1/pages | get | Получить список страниц сайта | + | 5
+1.
+``` json
+[
+  {
+    "siteId": 1,
+    "name": "Lenta.ru"
+  },
+  {
+    "siteId": 2,
+    "name": "Gazeta.ru"
+  }
+] 
+```
+
+2.
+``` json
+{
+  "siteId": 1,
+  "name": "Lenta.ru"
+} 
+```
+
+3.
+``` json
+{
+  "siteId": 3,
+  "name": "Lenta.ru"
+} 
+```
+
+4.
+` Status: OK or NotFound `
+
+5.
+``` json
+[
+  {
+    "pageId": 1,
+    "uri": "www.lenta.ru/new/100500"
+  }
+] 
+```
+
+### Персонажи
+Адресс | Тип запроса | Описание | Сделано | Пример ответа JSON
+---------- | ---------------- | ------------- | ------------ | --------------------
+/api/persons | get | Получить список персонажи | + | 1
+/api/persons/1 | get | Получить персонаж | + | 2
+/api/persons | post | Получить список персонажи | + | 3
+/api/persons/1 | delete | Удалить персонаж | + | 4
+/api/persons/1/keywords | get | Удалить персонаж | + | 5
+
+
+1.
+``` json
+[
+  {
+    "personId": 1,
+    "name": "Медведев"
+  },
+  {
+    "personId": 3,
+    "name": "Шойгу"
+  }
+]
+```
+
+2.
+``` json
+{
+  "personId": 1,
+  "name": "Медведев"
+}
+```
+
+3.
+``` json
+{
+  "personId": 4,
+  "name": "Достоевский"
+}
+```
+
+4.
+` Status: OK or NotFound `
+
+5.
+``` json
+[
+  {
+    "keywordId": 1,
+    "name": "Медведеву"
+  },
+  {
+    "keywordId": 2,
+    "name": "Медведева"
+  }
+]
+```

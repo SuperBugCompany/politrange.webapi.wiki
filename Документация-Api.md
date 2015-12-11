@@ -45,7 +45,7 @@ http://localhost:12354/api/stats/1?begin=11.11.2010&end=12.11.2011 | get | По�
 /api/sites | get | Получить список сайтов | + | 1
 /api/sites/1 | get | Получить сайт | + | 2
 /api/sites | post | Добавить сайт | + | 3
-/api/sites | put | Обновить запись | + | 4
+/api/sites/1 | put | Обновить запись | + | 4
 /api/sites | delete | Удалить сайт | + | 5
 /api/sites/1/pages | get | Получить список страниц сайта | + | 6
 /api/sites/1/pages | post | Добавить страниц сайта | + | 7
@@ -83,6 +83,9 @@ http://localhost:12354/api/stats/1?begin=11.11.2010&end=12.11.2011 | get | По�
 ` Status: OK or NotFound `
 
 5.
+` Status: OK or NotFound `
+
+6.
 ``` json
 [
   {

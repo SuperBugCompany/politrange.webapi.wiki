@@ -2,12 +2,13 @@
 1. [Статистика](https://github.com/SuperBugCompany/politrange.webapi/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-Api#%D0%A1%D1%82%D0%B0%D1%82%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0)
 1. [Сайт](https://github.com/SuperBugCompany/politrange.webapi/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-Api#%D0%A1%D0%B0%D0%B9%D1%82)
 1. [Персонажи](https://github.com/SuperBugCompany/politrange.webapi/wiki/%D0%94%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F-Api#%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8)
+1. 
 
 ### Статистика
 Адресс | Тип запроса | Описание | Сделано | Пример ответа JSON
 ---------- | ---------------- | ------------- | ------------ | --------------------
 /api/stats/1 | get |Получить список имена с упоминанием указанного сайта | + | 1
-/api/stats/1?begin=11.11.11&end=12.11.11 | get | Получить список имена и упоминаний за период | - | 2
+http://localhost:12354/api/stats/1?begin=11.11.2010&end=12.11.2011 | get | Получить список имена и упоминаний за период | + | 2
 
 1.
 ```json
@@ -24,6 +25,18 @@
 ```
 2.
 ``` json
+[
+  {
+    "personName": "Медведев",
+    "rank": 20,
+    "pageFoundDate": "2011-01-01T00:00:00"
+  },
+  {
+    "personName": "Навальный",
+    "rank": 10,
+    "pageFoundDate": "2011-01-01T00:00:00"
+  }
+]
 ```
 ### Сайт
 
@@ -32,8 +45,10 @@
 /api/sites | get | Получить список сайтов | + | 1
 /api/sites/1 | get | Получить сайт | + | 2
 /api/sites | post | Добавить сайт | + | 3
-/api/sites | delete | Удалить сайт | + | 4
-/api/sites/1/pages | get | Получить список страниц сайта | + | 5
+/api/sites | put | Обновить запись | + | 4
+/api/sites | delete | Удалить сайт | + | 5
+/api/sites/1/pages | get | Получить список страниц сайта | + | 6
+/api/sites/1/pages | post | Добавить страниц сайта | + | 7
 1.
 ``` json
 [

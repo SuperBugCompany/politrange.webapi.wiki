@@ -48,7 +48,7 @@ http://localhost:12354/api/stats/1?begin=11.11.2010&end=12.11.2011 | get | По�
 /api/sites/1 | put | Обновить запись | + | 4
 /api/sites | delete | Удалить сайт | + | 5
 /api/sites/1/pages | get | Получить список страниц сайта | + | 6
-/api/sites/1/pages | post | Добавить страниц сайта | + | 7
+
 1.
 ``` json
 [
@@ -101,9 +101,10 @@ http://localhost:12354/api/stats/1?begin=11.11.2010&end=12.11.2011 | get | По�
 /api/persons | get | Получить список персонажи | + | 1
 /api/persons/1 | get | Получить персонаж | + | 2
 /api/persons | post | Получить список персонажи | + | 3
-/api/persons/1 | delete | Удалить персонаж | + | 4
-/api/persons/1/keywords | get | Удалить персонаж | + | 5
-
+/api/persons/1 | put| Обновить персонаж | + | 4
+/api/persons/1 | delete | Удалить персонаж | + | 5
+/api/persons/1/keywords | get | Получить список ключевого слова | + | 6
+/api/persons/1/keywords | post | Добавить ключевого слова | + | 7
 
 1.
 ``` json

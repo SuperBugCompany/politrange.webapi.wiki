@@ -140,6 +140,9 @@ http://localhost:12354/api/stats/1?begin=11.11.2010&end=12.11.2011 | get | По�
 ` Status: OK or NotFound `
 
 5.
+` Status: OK or NotFound `
+
+6.
 ``` json
 [
   {
@@ -152,3 +155,12 @@ http://localhost:12354/api/stats/1?begin=11.11.2010&end=12.11.2011 | get | По�
   }
 ]
 ```
+
+7.
+``` json
+{
+  "keywordId": 9,
+  "name": "Медведевым"
+}
+```
+
